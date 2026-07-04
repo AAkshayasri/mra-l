@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria's Love Kiss For You 😘❤️</title>
+  <meta name="description" content="A cute surprise kiss for you!">
+  <!-- Google Fonts for Cartoon/Graffiti Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lilita+One&family=Fredoka:wght@400;600;700&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="kiss">
+
+  <!-- Background Decorative Particles & Floating Icons -->
+  <div id="particles-container" class="particles-bg"></div>
+
+  <!-- Custom Sparkle Canvas for cursor trail & hover sparks -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Screen Wipe Transition Overlay (Paint Splat Effect) -->
+  <div class="paint-transition-overlay animating" id="paint-transition">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="splash-svg">
+      <path id="splash-path" d="M -10 -10 C -10 -10, 50 -10, 110 -10 C 110 50, 110 50, 110 110 C 110 110, 50 110, -10 110 C -10 50, -10 50, -10 -10 Z" fill="#00bfff" />
+    </svg>
+  </div>
+
+  <!-- Main Pages Container -->
+  <main class="pages-container">
+
+    <section id="page-kiss" class="page-view active">
+      <div class="page-content">
+        <!-- Graffiti Title Page 3 -->
+        <div class="page-header-container">
+          <h1 class="page-title title-kiss">
+            <span class="word">
+              <span class="char" style="--char-index: 0">M</span>
+              <span class="char" style="--char-index: 1">a</span>
+              <span class="char" style="--char-index: 2">r</span>
+              <span class="char" style="--char-index: 3">i</span>
+              <span class="char" style="--char-index: 4">a</span>
+              <span class="char" style="--char-index: 5">'</span>
+              <span class="char" style="--char-index: 6">s</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 7">L</span>
+              <span class="char" style="--char-index: 8">o</span>
+              <span class="char" style="--char-index: 9">v</span>
+              <span class="char" style="--char-index: 10">e</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 11">K</span>
+              <span class="char" style="--char-index: 12">i</span>
+              <span class="char" style="--char-index: 13">s</span>
+              <span class="char" style="--char-index: 14">s</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 15">F</span>
+              <span class="char" style="--char-index: 16">o</span>
+              <span class="char" style="--char-index: 17">r</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 18">Y</span>
+              <span class="char" style="--char-index: 19">o</span>
+              <span class="char" style="--char-index: 20">u</span>
+            </span>
+            <span class="word">
+              <span class="char winking-bounce" style="--char-index: 21">😘❤️</span>
+            </span>
+          </h1>
+          <div class="title-drip-wrapper">
+            <div class="drip drip-kiss-1"></div>
+            <div class="drip drip-kiss-2"></div>
+            <div class="drip drip-kiss-3"></div>
+          </div>
+        </div>
+
+        <!-- Image Container -->
+        <div class="image-container-wrapper">
+          <div class="comic-frame-border"></div>
+          <div class="image-inner-container">
+            <img src="./images/ks.jpg" alt="Maria's Love Kiss For You" class="surprise-image">
+          </div>
+          <!-- Cute floating corner badges -->
+          <div class="badge badge-top-right">💋</div>
+          <div class="badge badge-bottom-left">✨</div>
+        </div>
+
+        <!-- Buttons Row -->
+        <div class="page-actions-row">
+          <button class="back-btn btn-blue" onclick="navigateWithTransition('index.html', '#00bfff')">
+            <span class="btn-text">⬅ Back to Home</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

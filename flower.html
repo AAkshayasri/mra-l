@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria's Love Flower For You 🌸❤️</title>
+  <meta name="description" content="A cute surprise flower for you!">
+  <!-- Google Fonts for Cartoon/Graffiti Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lilita+One&family=Fredoka:wght@400;600;700&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="flower">
+
+  <!-- Background Decorative Particles & Floating Icons -->
+  <div id="particles-container" class="particles-bg"></div>
+
+  <!-- Custom Sparkle Canvas for cursor trail & hover sparks -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Screen Wipe Transition Overlay (Paint Splat Effect) -->
+  <div class="paint-transition-overlay animating" id="paint-transition">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="splash-svg">
+      <path id="splash-path" d="M -10 -10 C -10 -10, 50 -10, 110 -10 C 110 50, 110 50, 110 110 C 110 110, 50 110, -10 110 C -10 50, -10 50, -10 -10 Z" fill="#ffd700" />
+    </svg>
+  </div>
+
+  <!-- Main Pages Container -->
+  <main class="pages-container">
+
+    <section id="page-flower" class="page-view active">
+      <div class="page-content">
+        <!-- Graffiti Title Page 4 -->
+        <div class="page-header-container">
+          <h1 class="page-title title-flower">
+            <span class="word">
+              <span class="char" style="--char-index: 0">M</span>
+              <span class="char" style="--char-index: 1">a</span>
+              <span class="char" style="--char-index: 2">r</span>
+              <span class="char" style="--char-index: 3">i</span>
+              <span class="char" style="--char-index: 4">a</span>
+              <span class="char" style="--char-index: 5">'</span>
+              <span class="char" style="--char-index: 6">s</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 7">L</span>
+              <span class="char" style="--char-index: 8">o</span>
+              <span class="char" style="--char-index: 9">v</span>
+              <span class="char" style="--char-index: 10">e</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 11">F</span>
+              <span class="char" style="--char-index: 12">l</span>
+              <span class="char" style="--char-index: 13">o</span>
+              <span class="char" style="--char-index: 14">w</span>
+              <span class="char" style="--char-index: 15">e</span>
+              <span class="char" style="--char-index: 16">r</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 17">F</span>
+              <span class="char" style="--char-index: 18">o</span>
+              <span class="char" style="--char-index: 19">r</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 20">Y</span>
+              <span class="char" style="--char-index: 21">o</span>
+              <span class="char" style="--char-index: 22">u</span>
+            </span>
+            <span class="word">
+              <span class="char flower-spin" style="--char-index: 23">🌸❤️</span>
+            </span>
+          </h1>
+          <div class="title-drip-wrapper">
+            <div class="drip drip-flower-1"></div>
+            <div class="drip drip-flower-2"></div>
+            <div class="drip drip-flower-3"></div>
+          </div>
+        </div>
+
+        <!-- Image Container -->
+        <div class="image-container-wrapper">
+          <div class="comic-frame-border"></div>
+          <div class="image-inner-container">
+            <img src="./images/flr.jpg" alt="Maria's Love Flower For You" class="surprise-image">
+          </div>
+          <!-- Cute floating corner badges -->
+          <div class="badge badge-top-left">🌸</div>
+          <div class="badge badge-bottom-right">🦋</div>
+        </div>
+
+        <!-- Buttons Row -->
+        <div class="page-actions-row">
+          <button class="back-btn btn-yellow" onclick="navigateWithTransition('index.html', '#ffd700')">
+            <span class="btn-text">⬅ Back to Home</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

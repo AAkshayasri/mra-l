@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose Your Surprise! 🎨❤️</title>
+  <meta name="description" content="Choose one of the cute cartoon cards to reveal a lovely surprise!">
+  <!-- Google Fonts for Cartoon/Graffiti Styling -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Lilita+One&family=Fredoka:wght@400;600;700&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <!-- Background Decorative Particles & Floating Icons -->
+  <div id="particles-container" class="particles-bg"></div>
+
+  <!-- Custom Sparkle Canvas for cursor trail & hover sparks -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Screen Wipe Transition Overlay (Paint Splat Effect) -->
+  <!-- We start with "animating" class so it slides out when loaded -->
+  <div class="paint-transition-overlay animating" id="paint-transition">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="splash-svg">
+      <path id="splash-path" d="M -10 -10 C -10 -10, 50 -10, 110 -10 C 110 50, 110 50, 110 110 C 110 110, 50 110, -10 110 C -10 50, -10 50, -10 -10 Z" fill="#ff4b82" />
+    </svg>
+  </div>
+
+  <!-- Main Pages Container -->
+  <main class="pages-container">
+
+    <!-- HOME PAGE -->
+    <section id="page-home" class="page-view active">
+      <div class="page-content">
+        <!-- Graffiti Title -->
+        <div class="graffiti-title-container">
+          <h1 class="graffiti-title">
+            <span class="word">
+              <span class="char" style="--char-index: 0">C</span>
+              <span class="char" style="--char-index: 1">h</span>
+              <span class="char" style="--char-index: 2">o</span>
+              <span class="char" style="--char-index: 3">o</span>
+              <span class="char" style="--char-index: 4">s</span>
+              <span class="char" style="--char-index: 5">e</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 6">Y</span>
+              <span class="char" style="--char-index: 7">o</span>
+              <span class="char" style="--char-index: 8">u</span>
+              <span class="char" style="--char-index: 9">r</span>
+            </span>
+            <span class="word">
+              <span class="char" style="--char-index: 10">S</span>
+              <span class="char" style="--char-index: 11">u</span>
+              <span class="char" style="--char-index: 12">r</span>
+              <span class="char" style="--char-index: 13">p</span>
+              <span class="char" style="--char-index: 14">r</span>
+              <span class="char" style="--char-index: 15">i</span>
+              <span class="char" style="--char-index: 16">s</span>
+              <span class="char" style="--char-index: 17">e</span>
+            </span>
+            <span class="word">
+              <span class="char heart-bounce" style="--char-index: 18">❤️</span>
+            </span>
+          </h1>
+          <!-- Drips graphic underneath -->
+          <div class="title-drip-wrapper">
+            <div class="drip drip-1"></div>
+            <div class="drip drip-2"></div>
+            <div class="drip drip-3"></div>
+            <div class="drip drip-4"></div>
+            <div class="drip drip-5"></div>
+          </div>
+        </div>
+
+        <!-- Three Cards Grid -->
+        <div class="cards-grid">
+          <!-- CARD 1: LOVE -->
+          <div class="card card-pink" id="card-hug" onclick="navigateWithTransition('hug.html', '#ff4b82')">
+            <div class="card-inner">
+              <div class="card-comic-border"></div>
+              <div class="card-sticker">❤️</div>
+              <div class="card-illustration">
+                <!-- SVG Heart Illustration -->
+                <svg viewBox="0 0 100 100" class="card-svg">
+                  <path d="M 50 85 C 50 85 15 55 15 30 C 15 12 35 12 50 28 C 65 12 85 12 85 30 C 85 55 50 85 50 85 Z" fill="#ff2e93" stroke="#111" stroke-width="4.5" stroke-linejoin="round"/>
+                  <!-- Face details -->
+                  <circle cx="40" cy="38" r="4.5" fill="#111" />
+                  <circle cx="60" cy="38" r="4.5" fill="#111" />
+                  <circle cx="41.5" cy="36.5" r="1.5" fill="#fff" />
+                  <circle cx="61.5" cy="36.5" r="1.5" fill="#fff" />
+                  <!-- Cheeks -->
+                  <ellipse cx="34" cy="43" rx="4" ry="2" fill="#ff7da9" />
+                  <ellipse cx="66" cy="43" rx="4" ry="2" fill="#ff7da9" />
+                  <!-- Smile -->
+                  <path d="M 45 44 Q 50 49 55 44" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h2 class="card-title">LOVE</h2>
+              <div class="card-doodles">
+                <span class="doodle doodle-star">★</span>
+                <span class="doodle doodle-cloud">☁</span>
+                <span class="doodle doodle-sparkle">✦</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 2: LOVEE -->
+          <div class="card card-blue" id="card-kiss" onclick="navigateWithTransition('kiss.html', '#00bfff')">
+            <div class="card-inner">
+              <div class="card-comic-border"></div>
+              <div class="card-sticker">💙</div>
+              <div class="card-illustration">
+                <!-- SVG Heart with winking face -->
+                <svg viewBox="0 0 100 100" class="card-svg">
+                  <path d="M 50 85 C 50 85 15 55 15 30 C 15 12 35 12 50 28 C 65 12 85 12 85 30 C 85 55 50 85 50 85 Z" fill="#00bfff" stroke="#111" stroke-width="4.5" stroke-linejoin="round"/>
+                  <!-- Winking Face details -->
+                  <path d="M 35 39 Q 40 35 45 39" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round" />
+                  <circle cx="60" cy="38" r="4.5" fill="#111" />
+                  <circle cx="61.5" cy="36.5" r="1.5" fill="#fff" />
+                  <!-- Cheeks -->
+                  <ellipse cx="34" cy="43" rx="4" ry="2" fill="#7be1ff" />
+                  <ellipse cx="66" cy="43" rx="4" ry="2" fill="#7be1ff" />
+                  <!-- Tongue smile -->
+                  <path d="M 46 44 Q 50 48 54 44" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M 48 46 Q 50 51 52 46 Z" fill="#ff4b82" stroke="#111" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h2 class="card-title">LOVEE</h2>
+              <div class="card-doodles">
+                <span class="doodle doodle-heart">♥</span>
+                <span class="doodle doodle-sparkle">✦</span>
+                <span class="doodle doodle-bolt">⚡</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CARD 3: LOVEEE -->
+          <div class="card card-yellow" id="card-flower" onclick="navigateWithTransition('flower.html', '#ffd700')">
+            <div class="card-inner">
+              <div class="card-comic-border"></div>
+              <div class="card-sticker">💛</div>
+              <div class="card-illustration">
+                <!-- SVG Heart with funny face -->
+                <svg viewBox="0 0 100 100" class="card-svg">
+                  <path d="M 50 85 C 50 85 15 55 15 30 C 15 12 35 12 50 28 C 65 12 85 12 85 30 C 85 55 50 85 50 85 Z" fill="#ffd700" stroke="#111" stroke-width="4.5" stroke-linejoin="round"/>
+                  <!-- Cute big eyes -->
+                  <circle cx="38" cy="38" r="5.5" fill="#111" />
+                  <circle cx="62" cy="38" r="5.5" fill="#111" />
+                  <circle cx="36" cy="36" r="2" fill="#fff" />
+                  <circle cx="60" cy="36" r="2" fill="#fff" />
+                  <circle cx="40" cy="40" r="1" fill="#fff" />
+                  <circle cx="64" cy="40" r="1" fill="#fff" />
+                  <!-- Cheeks -->
+                  <ellipse cx="30" cy="44" rx="4" ry="2" fill="#ffe97d" />
+                  <ellipse cx="70" cy="44" rx="4" ry="2" fill="#ffe97d" />
+                  <!-- Big open mouth smile -->
+                  <path d="M 43 45 C 43 45, 50 54, 57 45 Z" fill="#ff4b82" stroke="#111" stroke-width="2.5" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h2 class="card-title">LOVEEE</h2>
+              <div class="card-doodles">
+                <span class="doodle doodle-star">★</span>
+                <span class="doodle doodle-cloud">☁</span>
+                <span class="doodle doodle-heart">♥</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
